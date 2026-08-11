@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body class="container">
+    <!-- // PSEUDO CODE -->
+    <!-- 1). select a provider (input tag)
+    2). select amount (input tag)
+    3). pin ( h2 tag) , generate Airtime
+    4). balance (h2)
+    5). All pins ( s/n,pin,status,provider,amount) -->
+    <div class="Top">
+      <label for="Recharge Card">Network : </label>
+      <select name="Network" id="Network">
+        <option value="">MTN</option>
+        <option value="">Airtel</option>
+        <option value="">Glo</option>
+        <option value="">9mobile</option>
+      </select>
+      <br />
+      <label for="Amount">Amount</label>
+      <select name="Amount" id="Amount">
+        <option value="">200</option>
+        <option value="">500</option>
+        <option value="">1000</option>
+      </select>
+    </div>
+    <div class="Mid">
+      <h2>PIN :</h2>
+      <button>Generate Airtime</button>
+    </div>
+    <div class="Bottom">
+      <h2>Load Airtime</h2>
+      <input type="text" />
+      <button>Load Airtime</button>
+      <h3>Balance :</h3>
+      <h2>All Pins :</h2>
+    </div>
+    <div class="last">
+      <table>
+        <tr>
+          <th>S/n</th>
+          <th>Pin</th>
+          <th>Status</th>
+          <th>Provider</th>
+          <th>Amount</th>
+        </tr>
+      </table>
+    </div>
+
+    <!-- <input type="text" id="" /> -->
+  </body>
+</html>

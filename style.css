@@ -1,0 +1,28 @@
+.Top {
+  width: 500px;
+  margin-left: 100px;
+  .provider {
+    width: 100px;
+  }
+}
+.Mid {
+  width: 300px;
+  margin-left: 100px;
+  .provider {
+    width: 100px;
+  }
+}
+.last {
+  border: 2px solid slateblue;
+  border-collapse: collapse;
+  gap: 100px;
+  margin-left: 100px;
+}
+
+.Bottom {
+  justify-content: center;
+  margin-left: 100px;
+}
+.container {
+  background-color: rgb(67, 165, 42);
+}
